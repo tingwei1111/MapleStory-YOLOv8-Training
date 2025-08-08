@@ -1,0 +1,21 @@
+# 訓練/驗證/測試集路徑設定 (可以是: 1) 目錄路徑, 2) 包含路徑的txt文件, 3) 路徑列表)
+train: ./datasets/train/images  # 訓練集圖片路徑 (相對於本文件)
+val: ./datasets/val/images    # 驗證集圖片路徑 (相對於本文件)
+test:  # 測試集圖片路徑 (可選)
+
+# 類別名稱 (請替換為您的類別名稱)
+names: 
+  0: 類別1
+  1: 類別2
+  # 在此添加更多類別...
+
+# 類別數量
+nc: 2  # 更新為您的類別數量
+
+# 下載腳本/URL (可選)
+download: |
+  # 在此添加下載腳本或URL (如需自動下載資料集)
+  # 範例:
+  # - mkdir -p datasets
+  # - curl -L https://url.com/dataset.zip -o datasets/dataset.zip
+  # - unzip -q datasets/dataset.zip -d datasets/
