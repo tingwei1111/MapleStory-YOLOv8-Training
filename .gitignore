@@ -1,19 +1,7 @@
-# Large dataset files
-yolov8_mps_training/datasets/
+# Note: Large files are now handled by Git LFS
+# Only excluding some system files and temporary files
 
-# Model files and training outputs
-yolov8_mps_training/runs/
-yolov8_mps_training/yolov8n.pt
-*.pt
-*.onnx
-
-# Any large image or video files
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.tiff
+# Large video files (still exclude these as they're usually not needed)
 *.mp4
 *.avi
 *.mov

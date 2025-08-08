@@ -1,0 +1,22 @@
+train: ./train/images  # 訓練集圖片路徑
+val: ./val/images    # 驗證集圖片路徑
+test: /Users/ting/測試N/yolov8_mps_training/datasets/optimized/test/images
+
+# 類別數量
+nc: 6
+
+# 類別名稱
+names: ['character', 'environment', 'item', 'mob', 'npc', 'ui']
+
+# 類別說明
+# character: ['character', 'player', 'mycharacter', 'Me', 'Player']
+# environment: ['Platform', 'platform', 'ladder', 'ladder-green', 'portal', 'Portal', 'rope', 'Rope', 'walkable', 'climbable']
+# item: ['item', 'Item', 'cash', 'gold_coin', 'money', 'purple_ore', 'rune', 'yellow_ribbon', 'cold_eye_drop', 'fire_dog_drop', 'gray_drop', 'spore-item', 'tauro_drop', 'whitewolf_drop']
+# mob: ['mob', 'monster', 'Monster', 'cold_eye', 'fire_dog', 'golem', 'gray_wolf', 'pig', 'spore', 'tauromacis', 'treeenemy1', 'treeenemy2', 'white_wolf', 'wild_kargo']
+# npc: ['npc', 'bluebo', 'brownbear', 'greenbo', 'pinkbear', 'redbo']
+# ui: ['Arrow_DOWN', 'Arrow_LEFT', 'Arrow_RIGHT', 'Arrow_UP', 'Down', 'Left', 'Right', 'Up', 'down', 'left', 'right', 'up']
+
+# 數據集統計信息
+# - 訓練集: 3992 張圖片
+# - 驗證集: 998 張圖片
+# - 測試集: 464 張圖片
